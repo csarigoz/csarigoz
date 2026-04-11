@@ -4,7 +4,7 @@ I'm Cagri Sarigoz, a seasoned professional with over 15 years in the trenches of
 
 ### TL;DR
 
-- 🤓 Part-time startup: [HeyBe AI](https://heybe.ai/)
+- 🤓 Part-time startup: [HeyNews](https://heynews.co/)
 - 🧑🏻‍💻 part-time job: Head of SEO & AI Officer at [CitizenShipper](https://citizenshipper.com)
 - 🌱 I’m currently focusing on AI & Automation
 - 👯 I’m looking to collaborate on AI & Automation projects
