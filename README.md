@@ -1,17 +1,9 @@
-## Hi there 👋
+## Hi, I’m Cagri Sarigoz
 
-I'm Cagri Sarigoz, a seasoned professional with over 15 years in the trenches of marketing, product management, and AI integration. I thrive on turning complex problems into opportunities for growth and innovation.
+I’m the co-founder and CEO of [HeyNews](https://heynews.co/), where I build AI tools for founders and marketers. I lead product and engineering and work from İzmir, Türkiye.
 
-### TL;DR
+I previously led SEO and AI at [CitizenShipper](https://citizenshipper.com/) through January 2025.
 
-- 🤓 Part-time startup: [HeyNews](https://heynews.co/)
-- 🧑🏻‍💻 part-time job: Head of SEO & AI Officer at [CitizenShipper](https://citizenshipper.com)
-- 🌱 I’m currently focusing on AI & Automation
-- 👯 I’m looking to collaborate on AI & Automation projects
-- 🤔 I’m looking for help with poorly-documented projects
-- 💬 Ask me about Growth, Email Newsletters, SEO, No-code & Low-code Automation, Using AI tools to code as a non-technical person
-- 📫 How to reach me: [X](https://twitter.com/intent/follow?ref_src=twterm^follow|twgr^cagrisarigoz&region=follow_link&screen_name=cagrisarigoz) or [LinkedIn](https://www.linkedin.com/in/cagrisarigoz)
+I’m open to collaborating on AI automation and improving documentation for open-source projects. I’m happy to talk about newsletters, technical SEO, and building with low-code tools and coding agents.
 
-### More About Me
-
-Check [my portfolio](https://cagrisarigoz.com/portfolio/) for more details.
+[About me](https://cagrisarigoz.com/about/) · [Portfolio](https://cagrisarigoz.com/portfolio/) · [LinkedIn](https://www.linkedin.com/in/cagrisarigoz/) · [X](https://x.com/cagrisarigoz)
